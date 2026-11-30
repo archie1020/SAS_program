@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dm_demographics",
+  "source_file": "dm.sas",
+  "source_blob_sha": "a3feee35d5accd7343f47b82a3950e0fe28d3e48",
+  "source_commit": "de69014f432d8d1c6a54de958b2e27cd393c0090",
+  "notes": "Raw demographics CSV to SDTM-style DM staging dataset with formats, date parsing and renames; 20 rows of dm.csv supplied inline via datalines, common.sas replaced by a stand-in %common defining the SOURCE library."
+}

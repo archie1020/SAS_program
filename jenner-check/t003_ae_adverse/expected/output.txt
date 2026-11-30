@@ -1,0 +1,86 @@
+                                                   The Jenner System               03:38 Monday, November 30, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        SOURCE.ADVERSE         Observations          9
+                          Member Type          DATA                   Variables             20
+                          Engine               PARQUET                Indexes               0
+                          Created              11/30/2026 03:38:27    Deleted Observations  0
+                          Last Modified        11/30/2026 03:38:27    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_58cdf441bf1949a9a7a6229d012d5402/work/0f8b4247-d712-4314-9af0-4a5aed517234/adverse.parquet
+Inode Number       908744
+Access Permission  rw-r--r--
+File Size (bytes)  16125
+
+
+                                       Alphabetic List of Variables and Attributes
+
+ #   Variable   Type   Len   Label
+
+16   aeacn      Char    14
+ 7   aeaction   Num      8   Action taken: 1=drug stopped, 2=dose reduced, 3=dose increased, 4=no dose change, 5=unknown
+14   aebodsys   Char    40
+13   aedecod    Char    40
+ 9   aeend      Num      8   AE End date
+19   aeendtc    Char    10
+17   aerel      Char     8   Relatedness: 1=not,2=possibly,3=probably
+20   aeser      Char     1   Serious AE?
+15   aesev      Char     8   Severity/Intensity:1=mild,2=moderate,3=severe
+ 8   aestart    Num      8   AE Start date
+18   aestdtc    Char    10
+12   aeterm     Char    40
+ 3   aetext     Char    40   Event Verbatim Text
+ 1   bodysys    Char    40   Body System of Event
+ 2   prefterm   Char    40   Preferred Term for Event
+ 4   subject    Num      8   Subject Number
+10   uniqueid   Char     6   Company Wide Subject ID
+11   usubjid    Char     6
+ 5   _aerel     Num      8
+ 6   _aesev     Num      8
+
+                                                   The Jenner System               03:38 Monday, November 30, 2026     2
+
+    Obs    bodysys                       prefterm           aetext                       subject    _aerel    _aesev
+
+     1     CARDIAC DISORDERS             ATRIAL FLUTTER     RACING HEART BEAT              101         1         1
+     2     GASTROINTESTINAL DISORDERS    CONSTIPATION       CONSTIPATED                    101         2         1
+     3     CARDIAC DISORDERS             CARDIAC FAILURE    CONGESTIVE HEART FAILURE       102         2         2
+     4     PSYCHIATRIC DISORDERS         DELIRIUM           DISORIENTED AND DELIRIOUS      102         1         1
+     5     CARDIAC DISORDERS             PALPITATIONS       HEART POUNDING                 103         1         1
+     6     CARDIAC DISORDERS             TACHYCARDIA        ACCELERATED HEARTBEAT          103         2         2
+     7     GASTROINTESTINAL DISORDERS    ABDOMINAL PAIN     STOMACH PAIN                   201         3         2
+     8     GASTROINTESTINAL DISORDERS    DYSPEPSIA          UPSET STOMACH                  205         2         2
+     9     NERVOUS SYSTEM DISORDERS      CONVULSION         CONVULSIONS                    302         1         1
+
+    Obs    aeaction    aestart    aeend    uniqueid    usubjid    aeterm                       aedecod
+
+     1         1        40273     40273     UNI101     UNI101     RACING HEART BEAT            ATRIAL FLUTTER
+     2         2        40334     40339     UNI101     UNI101     CONSTIPATED                  CONSTIPATION
+     3         3        40224     40224     UNI102     UNI102     CONGESTIVE HEART FAILURE     CARDIAC FAILURE
+     4         4        40224     40224     UNI102     UNI102     DISORIENTED AND DELIRIOUS    DELIRIUM
+     5         5        40334     40334     UNI103     UNI103     HEART POUNDING               PALPITATIONS
+     6         2        40364     40364     UNI103     UNI103     ACCELERATED HEARTBEAT        TACHYCARDIA
+     7         4        40374     40384     UNI201     UNI201     STOMACH PAIN                 ABDOMINAL PAIN
+     8         4        40281     40288     UNI205     UNI205     UPSET STOMACH                DYSPEPSIA
+     9         1        40452     40452     UNI302     UNI302     CONVULSIONS                  CONVULSION
+
+    Obs    aebodsys                      aesev       aeacn             aerel       aestdtc       aeendtc       aeser
+
+     1     CARDIAC DISORDERS             mild        drug stopped      not         2070-04-06    2070-04-06      N
+     2     GASTROINTESTINAL DISORDERS    mild        dose reduced      possibly    2070-06-06    2070-06-11      N
+     3     CARDIAC DISORDERS             moderate    dose increased    possibly    2070-02-16    2070-02-16      N
+     4     PSYCHIATRIC DISORDERS         mild        no dose change    not         2070-02-16    2070-02-16      N
+     5     CARDIAC DISORDERS             mild        unknown           not         2070-06-06    2070-06-06      N
+     6     CARDIAC DISORDERS             moderate    dose reduced      possibly    2070-07-06    2070-07-06      N
+     7     GASTROINTESTINAL DISORDERS    moderate    no dose change    probably    2070-07-16    2070-07-26      N
+     8     GASTROINTESTINAL DISORDERS    moderate    no dose change    possibly    2070-04-14    2070-04-21      N
+     9     NERVOUS SYSTEM DISORDERS      mild        drug stopped      not         2070-10-02    2070-10-02      N
+
