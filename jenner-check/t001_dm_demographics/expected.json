@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-30T03:40:00Z",
+  "_captured_run_id": "r_2c914366cede48ff90f0ef2ea7310cba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SOURCE.DEMOGRAPHIC has 20 observations and 9 variables.",
+    "NOTE: FORMAT race defined (3 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

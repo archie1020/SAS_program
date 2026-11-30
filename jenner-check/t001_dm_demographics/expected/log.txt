@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in for the repo's common.sas (not in the repo): defines the SOURCE library */
+5          %macro common;
+6            libname source (work);
+7          %mend common;
+8
+9          /*Process the raw demographic data from a CSV file*/
+10         %common;
+NOTE: Library SOURCE uses 1 concatenated paths.
+11
+12         proc format;
+13            value trt
+14               1 = "Active"
+15               0 = "Placebo";
+16            value gender
+17               1 = "M"
+18               2 = "F"
+19               3 = "U";
+20            value race
+21               1 = "White"
+22               2 = "Black"
+23               3 = "Other";
+24         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT trt defined (2 ranges).
+NOTE: FORMAT gender defined (3 ranges).
+NOTE: FORMAT race defined (3 ranges).
+25
+26         data source.demographic;
+27         infile datalines dlm='2C0D'x dsd missover;
+28         length dob1 $10
+29                randdt1 $10;
+30         input subject trt gender race orace $ dob1 $ randdt1 $;
+31         dob=input(dob1,mmddyy10.);
+32         randdt=input(randdt1,mmddyy10.);
+33         format dob randdt mmddyy10.;
+34         uniqueid = 'UNI' || put(subject,3.);
+35         gender1=put(gender,gender.);
+36         race1=put(race,race.);
+37         trt1=put(trt,trt.);
+38         label subject  = "Subject Number"
+39               trt      = "Treatment"
+40               gender   = "Gender"
+41               race     = "Race"
+42               orace    = "Oher Race Specify"
+43               dob      = "Date of Birth"
+44               uniqueid = "Company Wide Subject ID"
+45               randdt   = "Randomization Date";
+46         drop dob1 randdt1 gender race;
+47         rename gender1=gender race1=race;
+48         datalines;
+69         ;
+70         run;
+NOTE: DATA SOURCE.DEMOGRAPHIC
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: The data set SOURCE.DEMOGRAPHIC has 20 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ae_adverse",
+  "source_file": "ae.sas",
+  "source_blob_sha": "9f7e800108fbb410a5c778fd6b7fffb79a52da1c",
+  "source_commit": "de69014f432d8d1c6a54de958b2e27cd393c0090",
+  "notes": "Adverse events mapping with formats and AE terms; 9 rows of ae.xlsx supplied inline as the TEMP dataset PROC IMPORT would create."
+}

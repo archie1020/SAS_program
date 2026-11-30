@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ds_dosing",
+  "source_file": "ds.sas",
+  "source_blob_sha": "5d5a48e3c358cdf3c75e1082000fbda5377291c8",
+  "source_commit": "de69014f432d8d1c6a54de958b2e27cd393c0090",
+  "notes": "Dosing dates: fills missing date parts and converts Excel serials; 12 rows of ds.xlsx Sheet1 supplied inline (plus one partial-date row) via a work library standing in for the xlsx libname."
+}
